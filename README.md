@@ -1,6 +1,6 @@
 # Harshit — Internship Portfolio
 
-A dependency-free, responsive portfolio for Harshit, a first-semester BCA student specializing in AI/ML.
+A dependency-free, responsive portfolio for Harshit, a BCA (Hons.) AI & ML undergraduate.
 
 
 ## Run locally
