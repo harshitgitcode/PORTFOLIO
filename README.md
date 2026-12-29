@@ -2,16 +2,6 @@
 
 A dependency-free, responsive portfolio for Harshit, a first-semester BCA student specializing in AI/ML.
 
-## Customize
-
-Open `index.html` and replace the `TODO` values in the contact section:
-
-- `TODO_ADD_YOUR_EMAIL@example.com`
-- `TODO_ADD_YOUR_GITHUB`
-- `TODO_ADD_YOUR_LINKEDIN`
-- `TODO: Add your city`
-
-The semester subjects, project cards, and learning journey are written as real, easy-to-edit content. Projects are intentionally labeled **In progress** or **Planned** until there is finished work to showcase.
 
 ## Run locally
 
