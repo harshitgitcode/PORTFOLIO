@@ -38,16 +38,25 @@ modal.addEventListener("click", (event) => {
   if (event.target === modal) modal.close();
 });
 
-document.querySelectorAll(".filter").forEach((filter) => {
-  filter.addEventListener("click", () => {
-    document.querySelectorAll(".filter").forEach((item) => item.classList.remove("active"));
-    filter.classList.add("active");
-    const selected = filter.dataset.filter;
-    document.querySelectorAll(".project-card").forEach((card) => {
-      card.classList.toggle("hidden", selected !== "all" && card.dataset.projectStatus !== selected);
-    });
+const projectFilters = document.querySelectorAll(".filter");
+const projectCards = document.querySelectorAll(".project-card");
+
+function filterProjects(selected) {
+  projectFilters.forEach((filter) => {
+    const isActive = filter.dataset.filter === selected;
+    filter.classList.toggle("active", isActive);
+    filter.setAttribute("aria-pressed", String(isActive));
   });
+  projectCards.forEach((card) => {
+    const isVisible = selected === "all" || card.dataset.projectStatus === selected;
+    card.classList.toggle("hidden", !isVisible);
+  });
+}
+
+projectFilters.forEach((filter) => {
+  filter.addEventListener("click", () => filterProjects(filter.dataset.filter));
 });
+filterProjects("all");
 
 const menuToggle = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".site-nav");
